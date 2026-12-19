@@ -4,14 +4,20 @@
 
 Vision Hack · Track 04 · R5.1.3 · Hritik Datta
 
-## Try the live planner locally
+## [Open the public ByFriday demo on AWS ↗](https://ho34rnxy7uatdi5s2gwk76zbaa0qjlwa.lambda-url.us-east-1.on.aws/)
 
-Run `python3 -B preview.py` and open [the demo](http://127.0.0.1:4199/). Use fictional examples only. This preview uses a recorded Bedrock ranking and recalculates each cart in Python. No AWS account, paid calls, voice setup or installs are needed for the typed path with Python 3.10+.
+**Temporary event demo · Ends 19 December 2026 at 5:05 PM IST (11:35 UTC).** Open the link in a browser and use fictional examples only. No sign-in or installation is needed for typing or tapping. Inventory, delivery and holds are simulated.
+
+### Try the stock-out challenge
 
 1. Enter **A quiet look for the boardroom. I have an oval face.** Face shape guides styling. Size remains open.
 2. Enter **Black round frames, wide, clear lenses, Pune by Friday, under ₹850.** Confirm the details. Orbit 37 costs ₹650 delivered.
 3. Simulate stock-outs in Pune, Mumbai and Bengaluru, in order. Watch the same pair move from ₹650 to ₹799. The final stock-out stops the cart because ₹850 fails a strict under-₹850 limit.
 4. Choose **Allow up to ₹850**. Compare Orbit 37 and Orbit 97. The replacement costs ₹51 more than the previous route and arrives four days earlier. Switching and approving a five-minute demo hold are separate decisions. Release the hold.
+
+## Run locally after the event
+
+Run `python3 -B preview.py` and open [the local preview on this computer](http://127.0.0.1:4199/). Use fictional examples only. This preview uses a recorded Bedrock ranking and recalculates each cart in Python. No AWS account, paid calls, voice setup or installs are needed for the typed path with Python 3.10+.
 
 ## What is real
 
