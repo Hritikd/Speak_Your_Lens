@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ByFriday · Your eyewear stylist · R5.1.3</title><link rel="stylesheet" href="/shop.css"><script type="module" src="/shop.js"></script></head>
+<body><header><b><svg viewBox="0 0 60 27" width="45" aria-hidden="true"><path d="M2 6 Q12 2 25 6 Q26 23 15 23 Q4 23 2 6 M35 6 Q47 2 58 6 Q56 23 45 23 Q34 23 35 6 M25 10 Q30 6 35 10" fill="none" stroke="currentColor" stroke-width="4"/></svg>ByFriday<span>.</span></b>
+<button id="reset" class="link">Start over</button></header>
+<main><section id="chat">
+<div id="heard" hidden><div><span id="last"></span><button id="edit" class="link">Edit</button><button id="undo" class="link">Undo</button></div></div>
+<div aria-live="polite"><div id="step" class="kicker">Personal eyewear stylist</div>
+<h1 id="headline">Finding your stylist…</h1><p id="note"></p></div>
+<section id="compare" aria-label="Compare the previous and proposed pairs" aria-live="polite" hidden></section>
+<div id="buttons"></div><div id="facts"></div><p id="caution"></p>
+<form id="ask"><textarea rows="2" id="words" maxlength="1000" spellcheck="false" autocomplete="off" placeholder="Tell me where you’ll wear them…" aria-label="Tell me about your glasses"></textarea>
+<div class="bar"><button type="button" id="talk" aria-controls="consent" aria-expanded="false" disabled><svg width="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10v4m5-9v14M12 1v22m5-17v12m5-9v6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg><span>Talk to me</span></button><button type="submit" id="send" disabled>Send ↑</button></div></form>
+<div id="consent" role="region" aria-labelledby="setupTitle" hidden><div role="status" aria-live="polite" aria-atomic="true"><b id="setupTitle" tabindex="-1">Speak naturally, then pause.</b><p id="disclose"></p></div>
+<label><input type="checkbox" id="slow"> Allow longer pauses</label>
+<div class="bar"><button id="setupPack" class="primary" aria-describedby="disclose" hidden>Set up English (US)</button><button id="retryPack" hidden>Check again</button><button id="start" class="primary" aria-describedby="disclose" hidden>Start conversation</button><button id="tapChoices" hidden>Shop by tapping</button><button id="type" class="link">Type instead</button><button id="closePack" class="link" hidden>Close</button></div></div>
+<div id="sound" hidden><div id="soundState" role="status"></div><meter id="meter" max=".16" aria-label="Speech level"></meter>
+<div class="bar"><button id="interrupt">Interrupt reply</button><button id="finish" class="primary">Finish thought</button><button id="stop">Stop voice</button></div></div>
+<div id="feedback" role="status"></div><div id="choices"></div>
+<button id="demo" class="link" hidden>▷ Try three fictional voice turns · mic off</button>
+<details id="timing" hidden><summary>Voice timings</summary><div id="measures"></div></details>
+</section>
+<aside><div id="gallery"></div><div id="credit"></div></aside></main>
+<footer><span>Fictional shop · 19 Dec 2026 · No purchases</span><span id="mode"></span></footer>
+<noscript>Enable JavaScript for this shop.</noscript></body></html>

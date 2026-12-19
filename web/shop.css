@@ -1,0 +1,83 @@
+*{box-sizing:border-box}
+:root{--ink:#123b34;--green:#10594c;--tint:#e3eee8;--muted:#526b62;--line:#d5ddd5;--paper:#fbfaf6;--orange:#b55225;font:16px/1.48 system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+body{max-width:1220px;margin:auto;padding:0 4vw;min-height:100svh;display:flex;flex-direction:column}
+header,footer,.bar,#heard>div,.price{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{padding:23px 0;border-bottom:1px solid var(--line)}
+header b{font-size:26px;letter-spacing:-1.4px;display:flex;align-items:center}
+header svg{margin-right:8px}header span{color:var(--orange)}
+button,textarea{color:inherit;font:inherit}
+button{cursor:pointer;border:1px solid var(--line);background:white;font-size:.9rem;font-weight:590;padding:.65rem 1rem;border-radius:24px;min-height:42px;transition:background .18s}
+button:hover{background:var(--tint);border-color:var(--green)}
+button:focus-visible,summary:focus-visible,textarea:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.link{border:0;background:none;padding:5px;text-decoration:underline;text-underline-offset:4px}
+button:disabled{cursor:default;opacity:.45}
+.primary,#send,#talk{background:var(--green);border-color:var(--green);color:white}
+#send{background:var(--ink)}.primary:hover,#talk:hover,#send:hover{background:#083128}
+#talk{display:flex;align-items:center;gap:9px}#talk svg{height:21px}
+main{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);gap:clamp(24px,6vw,90px);align-items:center;padding:42px 0;flex:1}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.09;font-weight:400;letter-spacing:-.04em;text-wrap:pretty}
+h1{font-size:clamp(1.8rem,3vw,2.6rem);margin:14px 0}
+.welcome h1{font-size:clamp(3rem,5vw,4.65rem);line-height:1.01;max-width:10em}
+h2{font-size:1.75rem;margin:8px 0}h3{font-size:1.33rem;margin:3px 0}
+.kicker{font-size:.75rem;letter-spacing:.15em;font-weight:700;text-transform:uppercase;color:var(--green)}
+#note,#credit,p,small,footer,#feedback,details{color:var(--muted)}
+p{margin:10px 0}#note{max-width:40ch}
+#facts,#buttons,#choices{display:flex;gap:7px;flex-wrap:wrap;margin:15px 0}
+#facts span{padding:.36rem .66rem;background:var(--tint);border-radius:8px;font-size:.88rem}
+#caution,#feedback{font-size:.91rem;color:#874222}
+:empty:is(#buttons,#facts,#choices,#feedback,#note,#caution){display:none}
+#ask{border-radius:24px;padding:14px;background:white;border:1px solid #aebfb5;box-shadow:0 6px 26px #172f2410;margin-top:22px}
+#ask:focus-within{border-color:var(--green);box-shadow:0 0 0 3px #17674c1a}
+textarea{display:block;border:none;width:100%;background:none;resize:vertical;padding:4px;min-height:62px;font-size:1.08rem}textarea:focus-visible{outline:none}
+#choices button{font-size:.86rem;text-align:left;padding:9px 13px;background:transparent}
+#choices button:hover{background:white}
+#consent,#sound{border-radius:18px;background:var(--tint);font-size:.93rem;padding:18px;margin-top:10px}
+#consent .bar,#sound .bar{margin-top:14px;flex-wrap:wrap}
+#soundState{font-weight:600}meter{width:100%;accent-color:var(--green)}
+#heard>div{margin-bottom:20px;border-bottom:1px solid var(--line);padding-bottom:8px;font-size:.9rem}
+#last{margin-right:auto;max-height:108px;overflow:auto;overflow-wrap:anywhere}
+#gallery{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+#gallery>*:first-child,#gallery>.wide{grid-column:1/-1}
+article{background:white;border:1px solid #dfe4dc;border-radius:22px;padding:13px;overflow:hidden;min-width:0}
+.art{display:grid;place-items:center;background:linear-gradient(135deg,#e6ebe2,#d9e6df);border-radius:15px;position:relative;padding:15px 0}
+.art svg{width:90%;max-width:400px;display:block;filter:drop-shadow(0 9px 5px #12332d12)}
+.art small{display:none}
+article:nth-of-type(2) .art{background:#f5e7d5}article:nth-of-type(3) .art{background:#ebe5dd}
+article p{font-size:.88rem;margin:5px 0 0}
+article button{margin:8px 0 0;max-width:100%;font-size:.83rem;padding:.5rem .7rem}
+.price{margin:6px 1px;font-size:.9rem;flex-wrap:wrap;gap:3px}
+.feature{padding:16px}
+.feature .art{padding:20px 0}
+.feature h3{font-size:1.72rem}
+.feature .price{margin-top:12px;font-size:1.07rem}
+#credit,#demo,footer,details{font-size:.82rem;margin-top:14px}
+#credit{line-height:1.65}#demo{padding-left:0}
+summary{cursor:pointer}footer{border-top:1px solid var(--line);padding:17px 0;flex-wrap:wrap}
+#gallery .intro{background:#e0ece6;border:0;padding:26px 30px 28px}
+.intro .art{background:none;padding:45px 0 20px}
+.intro h2{font-size:2.1rem}
+.intro .art svg{width:100%;transform:rotate(-8deg)}
+@media(max-width:820px){body{max-width:600px}header{padding:12px 0}main{display:flex;flex-direction:column;align-items:stretch;gap:18px;padding:24px 0}h1{font-size:1.75rem}.welcome h1{font-size:clamp(2.6rem,10vw,3.4rem)}#ask{margin-top:12px}.feature .art{padding:6px 0}.feature svg{max-width:310px}.price{flex-direction:column;align-items:start}#gallery{gap:8px}.intro .art{padding-top:16px}.intro h2{font-size:1.55rem}#gallery .intro{padding:18px}article{padding:9px}#last{font-size:.85rem}.bar{flex-wrap:wrap}footer{gap:5px}}
+[hidden]{display:none!important}
+
+/* Keep the totals, timing and consent adjacent, including at phone widths. */
+#chat{min-width:0}
+body.comparing #headline{font-size:clamp(1.6rem,2.45vw,2.2rem);margin:7px 0}
+body.comparing #note{max-width:54ch;font-size:.94rem}
+#compare{border:1px solid #b9cec4;border-radius:18px;overflow:hidden;background:#fff}
+.pair-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.pair-cell{padding:14px;display:grid;align-content:start;gap:3px;font-size:.86rem;color:var(--muted);line-height:1.38;overflow-wrap:anywhere}
+.pair-cell:last-child{background:#e6f2eb;border-left:1px solid #c7ddd2}
+.pair-cell .kicker{font-size:.69rem;letter-spacing:.11em}
+.pair-cell strong{font:600 1.18rem Georgia,serif;color:var(--ink)}
+.pair-cell b{margin-top:5px;color:var(--ink);font-size:1rem}
+.pair-delta{display:flex;align-items:center;justify-content:space-between;gap:3px 8px;flex-wrap:wrap;padding:10px 14px;border-top:1px solid #ceded5;font-size:.88rem}
+.pair-delta span{color:var(--muted)}
+body.comparing #buttons{margin:10px 0}
+@media(max-width:480px){
+ .pair-cell{padding:10px 8px;font-size:.79rem}
+ .pair-cell strong{font-size:1.02rem}
+ .pair-cell b{font-size:.88rem}
+ .pair-delta{padding:8px 10px}
+ body.comparing #buttons button{padding:9px 12px;font-size:.86rem}
+}
